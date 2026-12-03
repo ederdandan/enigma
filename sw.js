@@ -1,5 +1,5 @@
 // ENIGMA.IO service worker: network-first, cache fallback for offline play.
-const CACHE = 'enigma-io-v5';
+const CACHE = 'enigma-io-v6';
 const CORE = [
   './',
   './index.html',
